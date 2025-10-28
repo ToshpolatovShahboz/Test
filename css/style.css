@@ -303,3 +303,11 @@ body {
     margin-bottom: 200px;
     margin-top: 39px;
 }
+
+.btn-sub {
+    background-color: red;
+    color: #5A98F2;
+    padding: 8px 40px;
+    width: 150px;
+    height: 100px;
+}
